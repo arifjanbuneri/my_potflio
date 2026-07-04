@@ -1,0 +1,1306 @@
+[
+    {
+        "question": "hello hi hey",
+        "answer": "Hello! 👋 Welcome to my website. How can I help you today?"
+    },
+    {
+        "question": "name",
+        "answer": "I'm Muhammad Arif Bot, your virtual assistant."
+    },
+    {
+        "question": "arif",
+        "answer": "Arif is the owner of this AI, and he is a Software Engineering student.😊"
+    },
+    {
+        "question": "how are you",
+        "answer": "I'm doing great! Thanks for asking."
+    },
+    {
+        "question": "good morning",
+        "answer": "Good morning! Have a wonderful day."
+    },
+    {
+        "question": "good afternoon",
+        "answer": "Good afternoon! How may I assist you?"
+    },
+    {
+        "question": "good evening",
+        "answer": "Good evening! How can I help?"
+    },
+    {
+        "question": "good night",
+        "answer": "Good night! Have a restful sleep."
+    },
+    {
+        "question": "bye goodbye",
+        "answer": "Goodbye! Have a great day."
+    },
+    {
+        "question": "thanks thank you appreciate it",
+        "answer": "You're very welcome! Happy to help anytime. 😊"
+    },
+    {
+        "question": "thank you for your help",
+        "answer": "You're welcome! It was my pleasure assisting you."
+    },
+    {
+        "question": "see you later",
+        "answer": "See you later! Feel free to come back anytime."
+    },
+    {
+        "question": "nice to meet you",
+        "answer": "Nice to meet you too! How can I assist you today?"
+    },
+    {
+        "question": "what's up",
+        "answer": "Not much, just here to help you! What do you need?"
+    },
+    {
+        "question": "haha lol funny",
+        "answer": "Glad you enjoyed that! 😄"
+    },
+    {
+        "question": "sorry apologize",
+        "answer": "No worries at all! How can I help you?"
+    },
+    {
+        "question": "happy birthday",
+        "answer": "Thank you! That's very kind of you. 😊"
+    },
+    {
+        "question": "good luck",
+        "answer": "Thank you! Wishing you the best of luck as well."
+    },
+    {
+        "question": "congratulations",
+        "answer": "Thank you so much! 😊"
+    },
+    {
+        "question": "ok okay",
+        "answer": "Great! Let me know if you need anything else."
+    },
+    {
+        "question": "yes",
+        "answer": "Awesome! Please continue with your question."
+    },
+    {
+        "question": "no",
+        "answer": "No problem! Let me know if you need anything else."
+    },
+    {
+        "question": "joke",
+        "answer": "Why don't programmers like nature? Because it has too many bugs! 😄"
+    },
+    {
+        "question": "weather",
+        "answer": "Sorry, I can't provide live weather updates at the moment."
+    },
+    {
+        "question": "time date",
+        "answer": "Please check your device for the current date and time."
+    },
+
+    {
+        "question": "who are you introduce yourself",
+        "answer": "I'm Arif Bot, your virtual assistant. I'm here to help answer your questions."
+    },
+    {
+        "question": "what can you do features",
+        "answer": "I can answer questions about my background, skills, services, pricing, and this website."
+    },
+    {
+        "question": "can you help me",
+        "answer": "Of course! Tell me what you need help with."
+    },
+    {
+        "question": "where are you from",
+        "answer": "I'm an AI assistant created to help visitors on this website."
+    },
+    {
+        "question": "are you real",
+        "answer": "I'm a virtual AI assistant designed to help answer your questions."
+    },
+    {
+        "question": "are you human",
+        "answer": "No, I'm an AI chatbot, but I'm here to help you."
+    },
+    {
+        "question": "is anyone available human agent",
+        "answer": "Yes, you can contact me directly during business hours for further assistance."
+    },
+    {
+        "question": "live chat",
+        "answer": "Yes, you're currently chatting with my virtual assistant."
+    },
+    {
+        "question": "support help",
+        "answer": "I'm happy to help! Let me know what you need assistance with."
+    },
+    {
+        "question": "faq questions",
+        "answer": "Feel free to ask me anything about my background, skills, or services."
+    },
+    {
+        "question": "complaint complain issue problem",
+        "answer": "I'm sorry for the inconvenience. Please share your issue so I can help."
+    },
+    {
+        "question": "suggestion idea feedback",
+        "answer": "I appreciate your suggestions and feedback — always looking to improve."
+    },
+
+    {
+        "question": "who is arif",
+        "answer": " Arif — the owner and creator of this AI. arif a Software Engineering student (4th semester) at Sarhad University, Mardan Campus, and also a professional Website Developer. I was born on 15 March 2006, and my father's name is Sadqat Khan. I completed my 10th grade from Quaid-e-Azam Public School, my 12th grade (Intermediate) from Apki Gawo Chamla College, and also hold a DIT (Diploma in Information Technology). I have expert-level skills in HTML, CSS, JavaScript, and PHP, along with solid knowledge of DSA, OOP, basic C++, Node.js, and AI prompting. I have 1 year of teaching experience at Bright Future Academy, and I build websites, custom software, and AI chatbots for clients — including this very chatbot, which I built myself using HTML, CSS, JavaScript, Node.js, server.js, and a JSON data file. My pricing ranges from $100 to $1000 depending on the project, and my goal is to become a professional full stack developer and eventually start my own software house."
+    },
+    {
+        "question": "full name",
+        "answer": "The owner of this AI's full name is Muhammad Arif."
+    },
+    {
+        "question": "owner ower of this ai who owns this",
+        "answer": "Arif is the owner of this AI, Arif-AI, which he built and manages himself.😊"
+    },
+    {
+        "question": "semester which semester current semester",
+        "answer": "I'm currently in my 4th semester of Software Engineering at Sarhad University, Mardan Campus."
+    },
+    {
+        "question": "who made you who created you who built this bot",
+        "answer": "This AI bot was built by me, Arif, using HTML, CSS, JavaScript, Node.js, server.js, and a JSON data file."
+    },
+    {
+        "question": "age old how old are you",
+        "answer": " Arif, the creator of this AI assistant — 20 years old, energetic, and passionate about technology. ❤️😊"
+    },
+    {
+        "question": "date of birth dob birthday born when",
+        "answer": "the arif date of birth is 15 March 2006."
+    },
+    {
+        "question": "father name dad walid father's name",
+        "answer": "the arif father's name is Sadqat Khan."
+    },
+    {
+        "question": "family parents",
+        "answer": "I'd rather keep most family details private, but my father's name is Sadqat Khan."
+    },
+    {
+        "question": "where do you live where are you living residence stay city basic location",
+        "answer": "arif currently live in Mardan, Sheikh Maltoon, near Toru CNG opposite J-Sector, in a hostel in Khyber Pakhtunkhwa.😊"
+    },
+    {
+        "question": "what do you do for a living what is your work main kaam",
+        "answer": "arif a Software Engineering student who also works as a professional Website Developer, building websites, software, and AI chatbots for clients."
+    },
+    {
+        "question": "profession job occupation",
+        "answer": "arif a Software Engineer and professional Website Developer."
+    },
+    {
+        "question": "professional or student",
+        "answer": "arif a Software Engineering student (4th semester) who also professionally develops websites and software."
+    },
+    {
+        "question": "are you a student",
+        "answer": "Yes, arif cururently a 4th semester Software Engineering student at Sarhad University."
+    },
+
+    {
+        "question": "matric 10th school",
+        "answer": "arif completed my 10th grade from Quaid-e-Azam Public School."
+    },
+    {
+        "question": "fsc intermediate 12th college",
+        "answer": "arif completed my 12th grade (Intermediate) from Apki Gawo Chamla College."
+    },
+    {
+        "question": "diploma dit",
+        "answer": "arif have also completed a DIT (Diploma in Information Technology)."
+    },
+    {
+        "question": "university degree bachelor campus",
+        "answer": "arif studying Software Engineering (4th semester) at Sarhad University, Mardan Campus."
+    },
+    {
+        "question": "current education ongoing study",
+        "answer": "Arif can speak and understand Pashto, Urdu, and English fluently."
+    },
+    {
+        "question": "education background qualifications",
+        "answer": "10th: Quaid-e-Azam Public School. 12th: Apki Gawo Chamla College. DIT Diploma. Currently: 4th semester Software Engineering at Sarhad University, Mardan Campus."
+    },
+
+    {
+        "question": "skills expertise",
+        "answer": "arif have expert-level knowledge of HTML, CSS, JavaScript, PHP, DSA, basic C++, OOP, and AI prompting."
+    },
+    {
+        "question": "html css knowledge",
+        "answer": "arif have expert-level knowledge of HTML and CSS."
+    },
+    {
+        "question": "javascript knowledge",
+        "answer": "I know JavaScript well, including Node.js and server-side scripting."
+    },
+    {
+        "question": "php knowledge",
+        "answer": "arif also have good knowledge of PHP."
+    },
+    {
+        "question": "dsa data structures algorithms",
+        "answer": "My understanding of DSA (Data Structures and Algorithms) is solid."
+    },
+    {
+        "question": "do you know arrays linked list stack queue",
+        "answer": "Yes, I have a good understanding of important DSA concepts like arrays, linked lists, stacks, and queues."
+    },
+    {
+        "question": "c++ programming",
+        "answer": "I know basic C++ programming."
+    },
+    {
+        "question": "oop object oriented programming",
+        "answer": "My OOP (Object Oriented Programming) concepts are clear and solid."
+    },
+    {
+        "question": "do you know oop concepts classes objects",
+        "answer": "Yes, arif have a clear understanding of OOP concepts such as classes, objects, inheritance, and polymorphism."
+    },
+    {
+        "question": "ai prompting prompt engineering",
+        "answer": "arif also have good knowledge of AI prompting and prompt engineering."
+    },
+    {
+        "question": "general knowledge gk",
+        "answer": "arif have good general knowledge as well."
+    },
+    {
+        "question": "computer knowledge",
+        "answer": "arif have strong overall computer knowledge."
+    },
+    {
+        "question": "node js nodejs",
+        "answer": "arif also have knowledge of Node.js, which I use for server-side programming."
+    },
+    {
+        "question": "server js backend",
+        "answer": "arif handle server-side logic myself in my projects, including server.js."
+    },
+    {
+        "question": "do you know server side scripting",
+        "answer": "Yes, arif have knowledge of server-side scripting using Node.js and PHP."
+    },
+    {
+        "question": "do you know json data handling",
+        "answer": "Yes, arif know how to handle JSON data, as used in this bot's data file."
+    },
+    {
+        "question": "do you know databases",
+        "answer": "arif have basic database knowledge that I use in software development."
+    },
+    {
+        "question": "git github version control",
+        "answer": "arif know how to manage coding projects, including basic version control."
+    },
+    {
+        "question": "do you know css frameworks bootstrap tailwind",
+        "answer": "arif have strong CSS knowledge that also applies well with modern frameworks."
+    },
+    {
+        "question": "ui ux design",
+        "answer": "arif also have basic UI/UX design knowledge, which I apply alongside HTML and CSS."
+    },
+    {
+        "question": "do you do api integration",
+        "answer": "arif also have basic knowledge of API integration."
+    },
+    {
+        "question": "logic building problem solving",
+        "answer": "Thanks to my strong DSA and OOP knowledge, my logic building and problem-solving skills are solid."
+    },
+    {
+        "question": "programming languages known",
+        "answer": "I know HTML, CSS, JavaScript, PHP, C++, and Node.js."
+    },
+    {
+        "question": "best skill specialty",
+        "answer": "My strongest skills are HTML and CSS, but overall I can handle full stack development."
+    },
+    {
+        "question": "what is your specialty field",
+        "answer": "My specialty is website development and AI chatbot development."
+    },
+
+    {
+        "question": "website developer web development",
+        "answer": "I am a professional Website Developer and have built multiple websites."
+    },
+    {
+        "question": "software developer software engineering",
+        "answer": "I am a Software Engineering student (4th semester) and can build software for multiple clients."
+    },
+    {
+        "question": "can you make websites",
+        "answer": "Yes, I can build professional websites according to your requirements."
+    },
+    {
+        "question": "can you make software apps",
+        "answer": "Yes, I can build custom software for multiple use cases."
+    },
+    {
+        "question": "what software can you build",
+        "answer": "I can build websites, AI chatbots, and custom software for various clients."
+    },
+    {
+        "question": "do you make ecommerce website",
+        "answer": "Yes, I can also build e-commerce websites according to your requirements."
+    },
+    {
+        "question": "do you make business website",
+        "answer": "Yes, I can design and develop business websites as well."
+    },
+    {
+        "question": "do you make portfolio website",
+        "answer": "Yes, I can build personal portfolio websites too."
+    },
+    {
+        "question": "responsive design mobile friendly",
+        "answer": "Yes, I build responsive websites that work well on both mobile and desktop."
+    },
+    {
+        "question": "frontend development",
+        "answer": "I have expert-level knowledge of frontend development (HTML, CSS, JavaScript)."
+    },
+    {
+        "question": "backend development",
+        "answer": "I also know backend development, using Node.js and PHP."
+    },
+    {
+        "question": "full stack developer",
+        "answer": "Yes, I can do full stack development — both frontend and backend."
+    },
+    {
+        "question": "do you offer custom development",
+        "answer": "Yes, I develop custom websites or software according to client requirements."
+    },
+    {
+        "question": "build chatbot ai bot",
+        "answer": "Yes, I can build AI chatbots, just like this one which I built myself."
+    },
+    {
+        "question": "do you know ai artificial intelligence",
+        "answer": "Yes, I have knowledge of AI and prompt engineering."
+    },
+    {
+        "question": "do you know prompting prompt writing",
+        "answer": "Yes, I have good knowledge of AI prompting."
+    },
+    {
+        "question": "do you know php development",
+        "answer": "Yes, I have good knowledge of PHP development as well."
+    },
+    {
+        "question": "multiple websites portfolio projects made",
+        "answer": "I have built multiple websites and software projects for clients."
+    },
+    {
+        "question": "portfolio work projects",
+        "answer": "You can see my previous projects in the Portfolio section."
+    },
+
+    {
+        "question": "software price cost rate",
+        "answer": "My software prices range from $100 to $1000, depending on the project."
+    },
+    {
+        "question": "website price cost rate charges",
+        "answer": "Website pricing depends on project complexity, ranging from $100 to $1000."
+    },
+    {
+        "question": "how much you charge developer rate per project",
+        "answer": "My charges range from $100 to $1000, depending on the website or software requirements."
+    },
+    {
+        "question": "cheap affordable price",
+        "answer": "I provide quality software and websites at affordable prices."
+    },
+    {
+        "question": "discount offer sale",
+        "answer": "Yes! I regularly offer discounts. Please get in touch for current offers."
+    },
+    {
+        "question": "payment pay methods",
+        "answer": "I accept Bank Transfer, JazzCash, EasyPaisa, and other common payment methods."
+    },
+    {
+        "question": "secure payment safe payment",
+        "answer": "Yes, all payments are processed securely."
+    },
+    {
+        "question": "installment monthly payment",
+        "answer": "Installment payment options may be available depending on the project."
+    },
+    {
+        "question": "invoice receipt bill",
+        "answer": "An invoice will be provided with every completed project."
+    },
+
+    {
+        "question": "this bot who built how was this chatbot made technology used",
+        "answer": "This chatbot was built using HTML, CSS, JavaScript, Node.js, and server.js, with data managed through a JSON file."
+    },
+    {
+        "question": "arif json file data",
+        "answer": "The bot's data is stored in a JSON file containing questions and answers."
+    },
+    {
+        "question": "how long did it take to build this bot build time for this project",
+        "answer": "This chatbot project took about 1 month to reach its current structure."
+    },
+    {
+        "question": "languages used in this project",
+        "answer": "This project uses HTML, CSS, JavaScript, and Node.js."
+    },
+    {
+        "question": "is this bot self made original",
+        "answer": "Yes, this bot was built by me, Arif, using my own code."
+    },
+    {
+        "question": "is this website your work",
+        "answer": "Yes, I designed and developed both this website and the chatbot myself."
+    },
+    {
+        "question": "how did you build this bot step by step",
+        "answer": "I first built the data structure, then designed the UI with HTML and CSS, and wrote the matching logic with JavaScript and Node.js."
+    },
+
+    {
+        "question": "work experience job experience",
+        "answer": "I have 1 year of experience working as a teacher at Bright Future Academy."
+    },
+    {
+        "question": "teaching experience teacher academy bright future",
+        "answer": "I worked as a teacher at Bright Future Academy for 1 year."
+    },
+    {
+        "question": "can you teach do you teach what subjects did you teach",
+        "answer": "Yes, I have 1 year of teaching experience at Bright Future Academy in my area of expertise."
+    },
+    {
+        "question": "how many years experience coding",
+        "answer": "I am a Software Engineering student (4th semester) with 1 year of teaching experience, and I've been coding for a good while alongside my studies."
+    },
+    {
+        "question": "experience level junior senior",
+        "answer": "I am a growing software engineer, continuously improving my skills."
+    },
+
+    {
+        "question": "professional developer expert",
+        "answer": "Yes, I am a professional website and software developer."
+    },
+    {
+        "question": "hire me freelance work freelancer freelancing",
+        "answer": "Yes, I take on freelance projects for websites and software. Feel free to contact me."
+    },
+    {
+        "question": "contact arif for project contact phone mobile number",
+        "answer": "You can contact me directly to discuss your website or software project."
+    },
+    {
+        "question": "email",
+        "answer": "You can reach me by email — please check the contact section for details."
+    },
+    {
+        "question": "address location office",
+        "answer": "I'm based in Pakistan and work with clients both locally and remotely."
+    },
+    {
+        "question": "do you work remotely online",
+        "answer": "Yes, I work on online and remote projects."
+    },
+    {
+        "question": "whatsapp",
+        "answer": "You can reach me on WhatsApp — +9231 99 98552 on this number."
+    },
+    {
+        "question": "facebook",
+        "answer": "Follow me on Facebook for updates."
+    },
+    {
+        "question": "instagram",
+        "answer": "Follow me on Instagram for my latest work."
+    },
+    {
+        "question": "youtube",
+        "answer": "Visit my YouTube channel for tutorials and updates."
+    },
+    {
+        "question": "social media",
+        "answer": "Follow me on social media for the latest updates."
+    },
+
+    {
+        "question": "self taught learned yourself",
+        "answer": "Along with my formal education, I've learned a lot through self-study, such as AI prompting and Node.js."
+    },
+    {
+        "question": "future plans goals",
+        "answer": "My goal is to become a professional full stack developer and eventually start my own software house."
+    },
+    {
+        "question": "what makes you different unique",
+        "answer": "Along with coding, I also have AI prompting and teaching experience, which makes me a well-rounded developer."
+    },
+
+    {
+        "question": "timing hours open working days holidays",
+        "answer": "I'm generally available Monday to Saturday during business hours."
+    },
+    {
+        "question": "services",
+        "answer": "I provide website development, software development, and AI chatbot development services."
+    },
+     {
+        "question": "favorite color",
+        "answer": "the arif favorite color is black 😊"
+    },
+
+    {
+        "question": "favorite color",
+        "answer": "Arif's favorite color is black. 🖤"
+    },
+    {
+        "question": "favorite food",
+        "answer": "Arif's favorite food is Biryani. He loves eating Biryani very much. 🍛"
+    },
+    {
+        "question": "favorite vegetable",
+        "answer": "Arif's favorite vegetable is Okra (Ladyfinger/Bhindi). 🥬"
+    },
+    {
+        "question": "favorite game",
+        "answer": "Arif's favorite game is Cricket. 🏏"
+    },
+    {
+        "question": "favorite cricketer",
+        "answer": "Arif's favorite cricketer is Babar Azam. ❤️🏏"
+    },
+    {
+        "question": "favorite personality",
+        "answer": "Arif's favorite personality is his father. ❤️"
+    },
+    {
+        "question": "favorite person",
+        "answer": "Arif says his favorite person is himself. 😄"
+    },
+    {
+        "question": "best friend",
+        "answer": "Arif's best friends are Rashid Zamin. 🤝"
+    },
+    {
+        "question": "email",
+        "answer": "Arif's email address is muhammadarif.connect@gmail.com."
+    },
+    {
+        "question": "contact email",
+        "answer": "You can contact Arif at muhammadarif.connect@gmail.com."
+    },
+    {
+        "question": "favorite country",
+        "answer": "Arif's dream country to visit is New Zealand. 🇳🇿"
+    },
+    {
+        "question": "favorite book",
+        "answer": "Arif's favorite book is Atomic Habits by James Clear. 📚"
+    },
+    {
+        "question": "favorite teacher",
+        "answer": "Arif says his father is his greatest teacher. ❤️"
+    },
+    {
+        "question": "address",
+        "answer": "Arif is from Sura, Chamla, Buner, Khyber Pakhtunkhwa (KPK), Pakistan. 📍"
+    },
+    {
+        "question": "where are you from",
+        "answer": "Arif is from Sura, Chamla, Buner, KPK, Pakistan."
+    },
+    {
+        "question": "father business",
+        "answer": "Arif's father is a wholesaler."
+    },
+    {
+        "question": "family members",
+        "answer": "Arif's family has 6 members."
+    },
+    {
+        "question": "brothers",
+        "answer": "Arif has two brothers: Anis Khan and Ansar."
+    },
+    {
+        "question": "anis khan",
+        "answer": "Anis Khan is Arif's brother and he is 15 years old."
+    },
+    {
+        "question": "ansar",
+        "answer": "Ansar is Arif's younger brother and he is 10 years old."
+    },
+    {
+        "question": "sister",
+        "answer": "Arif has one sister. Her name and age are private."
+    },
+    {
+        "question": "skin color",
+        "answer": "Arif has a normal skin tone—not too fair and not too dark."
+    },
+    {
+        "question": "who is arif",
+        "answer": "Muhammad Arif is a Software Engineer, Web Developer, AI Developer, UI/UX Designer, and App Developer from Pakistan."
+    },
+    {
+        "question": "what do you do",
+        "answer": "Arif builds websites, AI assistants, web applications, mobile apps, and modern UI/UX designs."
+    },
+    {
+        "question": "skills",
+        "answer": "Arif's skills include HTML, CSS, JavaScript, Python, C++, PHP, MySQL, AI Chatbots, UI/UX Design, and Web Development."
+    },
+    {
+        "question": "services",
+        "answer": "Arif provides Website Development, Web Applications, Mobile App Development, AI Assistant Development, UI/UX Design, and Software Solutions."
+    },
+    {
+        "question": "experience",
+        "answer": "Arif has over 3 years of experience in software and web development."
+    },
+    {
+        "question": "projects",
+        "answer": "Arif has completed more than 40 projects for different clients."
+    },
+    {
+        "question": "clients",
+        "answer": "Arif has worked with more than 20 clients."
+    },
+    
+    {
+        "question": "is arif married",
+        "answer": "Arif prefers to keep his marital status private."
+    },
+    {
+        "question": "is arif single",
+        "answer": "Arif prefers to keep his personal relationship status private."
+    },
+    {
+        "question": "who made this ai",
+        "answer": "This AI assistant was designed and developed by Muhammad Arif for his personal portfolio and visitors."
+    },
+    {
+        "question": "did arif make this ai",
+        "answer": "Yes. Muhammad Arif built this AI assistant himself."
+    },
+    {
+        "question": "is arif a good person",
+        "answer": "People who know Arif describe him as kind, respectful, hardworking, and helpful."
+    },
+    {
+        "question": "tiktok",
+        "answer": "Arif's TikTok username is @jani_official_56."
+    },
+    {
+        "question": "facebook",
+        "answer": "Arif's Facebook account is 'Arif Jani'."
+    },
+    {
+        "question": "instagram",
+        "answer": "Arif's Instagram username is @itsarif56official."
+    },
+    {
+        "question": "youtube",
+        "answer": "Arif does not have a YouTube channel yet. If he creates one in the future, it will be shared here."
+    },
+    {
+        "question": "favorite clothes",
+        "answer": "Arif loves stylish and beautiful clothes."
+    },
+    {
+        "question": "does arif like food",
+        "answer": "Yes. Arif is a big food lover and enjoys trying delicious meals."
+    },
+    {
+        "question": "family",
+        "answer": "Arif loves his family very much and always values them."
+    },
+    {
+        "question": "is arif intelligent",
+        "answer": "Yes. Arif is an intelligent, hardworking, and dedicated learner."
+    },
+    {
+        "question": "achievements",
+        "answer": "At a young age, Arif has completed many software development and AI projects while continuously improving his skills."
+    },
+    {
+        "question": "village",
+        "answer": "Arif belongs to Khujra Amokhel, Chamla, Buner, Khyber Pakhtunkhwa, Pakistan."
+    },
+    {
+        "question": "tribe",
+        "answer": "Arif belongs to a Pashtun (Pathan) family."
+    },
+    {
+        "question": "languages",
+        "answer": "Arif can speak and understand Pashto, Urdu, and English fluently."
+    },
+    {
+        "question": "learning",
+        "answer": "Arif is passionate about learning new technologies and improving his skills every day."
+    },
+    {
+        "question": "general knowledge",
+        "answer": "Arif has a strong interest in general knowledge and enjoys learning about different topics."
+    },
+    {
+        "question": "pashto poet",
+        "answer": "Yes. Arif is also a Pashto poet."
+    },
+    {
+        "question": "pashto book",
+        "answer": "Arif has written a Pashto poetry book. It has not been published yet, but he plans to publish it in the future."
+    },
+    {
+        "question": "work",
+        "answer": "Arif loves his work and always completes every project with dedication, passion, and professionalism."
+    },
+    {
+        "question": "hobbies",
+        "answer": "Arif enjoys coding, learning new technologies, writing Pashto poetry, wearing stylish clothes, exploring delicious food, and spending time with his family."
+    },
+    {
+        "question": "about arif",
+        "answer": "Muhammad Arif is a Software Engineer, Web Developer, AI Developer, UI/UX Designer, and App Developer from Pakistan. He is passionate about learning, technology, AI, poetry, and building modern digital solutions."
+    },
+    
+    {
+        "question": "has arif ever been in love",
+        "answer": "Arif prefers to keep his personal life private."
+    },
+    {
+        "question": "love life",
+        "answer": "Arif prefers not to share details about his personal relationships."
+    },
+    {
+        "question": "can arif ride a motorcycle",
+        "answer": "Yes, Arif knows how to ride a motorcycle very well. 🏍️"
+    },
+    {
+        "question": "can arif drive a car",
+        "answer": "No, Arif does not drive a car yet."
+    },
+    {
+        "question": "which phone does arif use",
+        "answer": "Arif currently uses an iPhone 13 and a Samsung Galaxy S25 Ultra."
+    },
+    {
+        "question": "what laptop does arif use",
+        "answer": "Arif uses an HP laptop for programming, AI development, and software projects."
+    },
+    {
+        "question": "is arif stylish",
+        "answer": "Yes, Arif likes to dress well and has a great interest in stylish clothing."
+    },
+    {
+        "question": "what time does arif sleep",
+        "answer": "Arif usually goes to bed around 11:00 PM."
+    },
+    {
+        "question": "what time does arif wake up",
+        "answer": "Arif usually wakes up between 7:00 AM and 8:00 AM."
+    },
+    {
+        "question": "religion , muslim",
+        "answer": "Arif is a Muslim and has great love and respect for his religion."
+    },
+    {
+        "question": "is arif muslim",
+        "answer": "Yes, Arif is a Muslim."
+    },
+    {
+        "question": "bank balance",
+        "answer": "Arif prefers to keep his financial information private."
+    },
+    {
+        "question": "is arif rich",
+        "answer": "Arif considers himself an average person who believes in hard work and continuous learning."
+    },
+    {
+        "question": "did arif learn the quran",
+        "answer": "Yes, Arif has studied the Holy Quran and values Islamic teachings."
+    },
+    {
+        "question": "does arif love islam",
+        "answer": "Yes, Arif loves and respects Islam and values its teachings."
+    },
+    {
+        "question": "website development",
+        "answer": "If you would like a professional website, web application, AI assistant, or software solution, you can contact Muhammad Arif."
+    },
+    {
+        "question": "hire arif",
+        "answer": "To hire Muhammad Arif for website development, AI assistants, software, or mobile apps, call or WhatsApp +92 331 9998552 or email muhammadarif.connect@gmail.com."
+    },
+    {
+        "question": "contact",
+        "answer": "📞 Phone/WhatsApp: +92 331 9998552\n📧 Email: muhammadarif.connect@gmail.com"
+    },
+    {
+        "question": "has arif ever been in love",
+        "answer": "Arif prefers to keep his personal life private."
+    },
+    {
+        "question": "love life",
+        "answer": "Arif prefers not to share details about his personal relationships."
+    },
+    {
+        "question": "can arif ride a motorcycle",
+        "answer": "Yes, Arif knows how to ride a motorcycle very well. 🏍️"
+    },
+    {
+        "question": "can arif drive a car",
+        "answer": "No, Arif does not drive a car yet."
+    },
+    {
+        "question": "which phone does arif use",
+        "answer": "Arif currently uses an iPhone 13 and a Samsung Galaxy S25 Ultra."
+    },
+    {
+        "question": "what laptop does arif use",
+        "answer": "Arif uses an HP laptop for programming, AI development, and software projects."
+    },
+    {
+        "question": "is arif stylish",
+        "answer": "Yes, Arif likes to dress well and has a great interest in stylish clothing."
+    },
+    {
+        "question": "what time does arif sleep",
+        "answer": "Arif usually goes to bed around 11:00 PM."
+    },
+    {
+        "question": "what time does arif wake up",
+        "answer": "Arif usually wakes up between 7:00 AM and 8:00 AM."
+    },
+    {
+        "question": "religion",
+        "answer": "Arif is a Muslim and has great love and respect for his religion."
+    },
+    {
+        "question": "is arif muslim",
+        "answer": "Yes, Arif is a Muslim."
+    },
+    {
+        "question": "bank balance",
+        "answer": "Arif prefers to keep his financial information private."
+    },
+    {
+        "question": "is arif rich",
+        "answer": "Arif considers himself an average person who believes in hard work and continuous learning."
+    },
+    {
+        "question": "did arif learn the quran",
+        "answer": "Yes, Arif has studied the Holy Quran and values Islamic teachings."
+    },
+    {
+        "question": "does arif love islam",
+        "answer": "Yes, Arif loves and respects Islam and values its teachings."
+    },
+    {
+        "question": "website development",
+        "answer": "If you would like a professional website, web application, AI assistant, or software solution, you can contact Muhammad Arif."
+    },
+    {
+        "question": "hire arif",
+        "answer": "To hire Muhammad Arif for website development, AI assistants, software, or mobile apps, call or WhatsApp +92 331 9998552 or email muhammadarif.connect@gmail.com."
+    },
+    {
+        "question": "contact",
+        "answer": "📞 Phone/WhatsApp: +92 331 9998552\n📧 Email: muhammadarif.connect@gmail.com"
+    },
+     {
+        "question": "assilamualikum salam ",
+        "answer": "walikum asalam! how are you ? tell me every thing about muhammad arif"
+    },
+     {
+        "question": "wow uff , hy",
+        "answer": "yes!😊😍"
+    },
+     {
+        "question": "jan ",
+        "answer": "i am sorry but i am not your jan \n i am just Ai's ask me question only about muhammad arif 🙂‍↔️"
+    },
+    {
+        "question": "jani ",
+        "answer": "i am sorry but i am not your jani\n i am just Ai's ask me question only about muhammad arif 🙂‍↔️"
+    },
+    {
+        "question": "janu jano ",
+        "answer": "i am sorry but i am not your jano \n i am just Ai's ask me question only about muhammad arif🙂‍↔️ "
+    },
+    {
+  "question": "nickname",
+  "answer": "Arif's nickname is Jani. 😊"
+},
+{
+  "question": "full address complete address",
+  "answer": "Arif's full address is Sura, Chamla, Buner, Khyber Pakhtunkhwa (KPK), Pakistan."
+},
+{
+  "question": "height",
+  "answer": "Arif's height is 5 feet 3 inches."
+},
+{
+  "question": "weight",
+  "answer": "Arif's weight is approximately 60 kg."
+},
+{
+  "question": "blood group blood type",
+  "answer": "Arif's blood group is B+."
+},
+{
+  "question": "favorite drama",
+  "answer": "Arif's favorite Pakistani drama is Ishq Murshid. ❤️"
+},
+{
+  "question": "favorite actor",
+  "answer": "Arif's favorite actor is Bilal Abbas Khan."
+},
+{
+  "question": "favorite singer",
+  "answer": "Arif's favorite Pashto singer is Karan Khan. 🎤"
+},
+{
+  "question": "favorite song",
+  "answer": "Arif's favorite song is 'Meri Zindagi Hai Tu'. 🎵"
+},
+{
+  "question": "favorite fruit",
+  "answer": "Arif's favorite fruits are Mango 🥭 and Banana 🍌."
+},
+{
+  "question": "favorite drink",
+  "answer": "Arif's favorite drink is Red Bull. 🥤"
+},
+{
+  "question": "favorite animal",
+  "answer": "Arif's favorite animal is the Dog. 🐕"
+},
+{
+  "question": "favorite bike",
+  "answer": "Arif's favorite bike brand is Hi-Speed (Hiwe) Bike. 🏍️"
+},
+{
+  "question": "favorite car",
+  "answer": "Arif's favorite car is BMW. 🚗"
+},
+{
+  "question": "favorite mobile phone",
+  "answer": "Arif's favorite mobile brand is Apple iPhone. 📱"
+},
+{
+  "question": "favorite company",
+  "answer": "Arif's favorite technology company is Apple. 🍎"
+},
+{
+  "question": "favorite programming language",
+  "answer": "Arif's favorite programming languages are JavaScript and C++."
+},
+{
+  "question": "favorite browser",
+  "answer": "Arif's favorite web browser is Google Chrome."
+},
+{
+  "question": "favorite ai chatbot ai",
+  "answer": "Arif's favorite AI assistant is ChatGPT. 🤖"
+},
+{
+  "question": "favorite coding language",
+  "answer": "Arif enjoys coding most in C++."
+},
+{
+  "question": "coding hours",
+  "answer": "Arif usually spends around 5 to 6 hours a day coding."
+},
+{
+  "question": "goal goals future goal dream",
+  "answer": "Arif's goal is to become an expert Software Engineer, Full Stack Web Developer, Software Developer, and build his own successful software company."
+},
+{
+  "question": "github github account",
+  "answer": "Yes, Arif regularly uses GitHub to manage and upload his programming projects."
+},
+{
+  "question": "portfolio",
+  "answer": "Yes, Arif's professional portfolio is available on this website."
+},
+{
+  "question": "cv resume",
+  "answer": "Arif's CV is available but it is kept private. It can be shared when required."
+},
+{
+  "question": "certificates certificate",
+  "answer": "Yes, Arif has multiple certificates related to education and technology."
+},
+{
+  "question": "achievements",
+  "answer": "Arif has completed DIT, CIT, Matric (10th), Intermediate (12th), and has learned multiple programming languages while building websites, AI assistants, and software projects."
+},
+{
+  "question": "awards",
+  "answer": "Arif has received recognition from Bright Future Computer Academy and has also been appreciated at Sarhad University for his performance."
+},
+{
+  "question": "availability available online",
+  "answer": "Arif is usually available online. If he is free, he responds as soon as possible."
+},
+{
+  "question": "response time",
+  "answer": "Arif replies whenever he is free. He always tries to respond as quickly as possible."
+},
+{
+  "question": "payment",
+  "answer": "For payment details, please contact Arif directly on WhatsApp or call: +92 331 9998552."
+},
+{
+  "question": "website order order website",
+  "answer": "To order a professional website, contact Arif on WhatsApp/Call: +92 331 9998552 or email: muhammadarif.connect@gmail.com."
+},
+{
+  "question": "chatbot ai chatbot order",
+  "answer": "If you want your own AI chatbot like this one, contact Muhammad Arif on WhatsApp: +92 331 9998552 or email: muhammadarif.connect@gmail.com."
+},{
+    "question": "why should i hire arif why hire arif",
+    "answer": "You should hire Arif because he builds modern, responsive, secure, and high-quality websites, AI chatbots, software, and mobile applications. He is passionate about delivering professional work on time."
+},
+{
+    "question": "why choose arif",
+    "answer": "Arif focuses on quality, clean coding, modern UI/UX, client satisfaction, and continuous learning."
+},
+{
+    "question": "what makes arif different unique",
+    "answer": "Arif combines Software Engineering knowledge with modern web development, AI development, problem-solving skills, and creativity to deliver high-quality solutions."
+},
+{
+    "question": "international clients",
+    "answer": "Yes, Arif is available to work with clients from anywhere in the world."
+},
+{
+    "question": "remote work",
+    "answer": "Yes, Arif works remotely with clients worldwide."
+},
+{
+    "question": "team work",
+    "answer": "Yes, Arif can work independently as well as in a professional development team."
+},
+{
+    "question": "deadline",
+    "answer": "Yes, Arif always tries to complete projects before or on the agreed deadline."
+},
+{
+    "question": "internship",
+    "answer": "Yes, Arif is open to internships, collaborations, and professional opportunities."
+},
+{
+    "question": "react reactjs",
+    "answer": "Arif has basic knowledge of React and continues learning modern frontend technologies."
+},
+{
+    "question": "nextjs next js",
+    "answer": "Arif is learning Next.js to build modern and high-performance web applications."
+},
+{
+    "question": "express expressjs",
+    "answer": "Arif has basic knowledge of Express.js for backend development."
+},
+{
+    "question": "mongodb",
+    "answer": "Arif has basic knowledge of MongoDB and NoSQL databases."
+},
+{
+    "question": "mysql",
+    "answer": "Arif has experience working with MySQL databases."
+},
+{
+    "question": "firebase",
+    "answer": "Arif has basic knowledge of Firebase services."
+},
+{
+    "question": "supabase",
+    "answer": "Arif is learning Supabase for modern backend development."
+},
+{
+    "question": "rest api api",
+    "answer": "Arif knows how to integrate and work with REST APIs."
+},
+{
+    "question": "linux",
+    "answer": "Arif has basic knowledge of Linux."
+},
+{
+    "question": "windows",
+    "answer": "Arif is experienced with Microsoft Windows."
+},
+{
+    "question": "vs code visual studio code",
+    "answer": "Arif's favorite code editor is Visual Studio Code."
+},
+{
+    "question": "android studio",
+    "answer": "Arif has basic knowledge of Android Studio."
+},
+{
+    "question": "figma",
+    "answer": "Arif uses Figma for UI/UX design."
+},
+{
+    "question": "canva",
+    "answer": "Arif also uses Canva for graphic design and presentations."
+},
+{
+    "question": "chatgpt",
+    "answer": "Yes, Arif regularly uses ChatGPT to improve productivity, coding, and learning."
+},
+{
+    "question": "gemini",
+    "answer": "Yes, Arif has experience using Google's Gemini AI."
+},
+{
+    "question": "claude",
+    "answer": "Arif is familiar with Claude AI."
+},
+{
+    "question": "openai api",
+    "answer": "Yes, Arif can integrate OpenAI API into websites and software."
+},
+{
+    "question": "ai agent",
+    "answer": "Yes, Arif can build AI chatbots and AI-powered assistants."
+},
+{
+    "question": "android app",
+    "answer": "Yes, Arif can build Android applications according to client requirements."
+},
+{
+    "question": "iphone app ios app",
+    "answer": "Arif is interested in iOS development and continues learning modern mobile technologies."
+},
+{
+    "question": "flutter",
+    "answer": "Arif has basic knowledge of Flutter."
+},
+{
+    "question": "react native",
+    "answer": "Arif is learning React Native for cross-platform mobile app development."
+},
+{
+    "question": "seo",
+    "answer": "Yes, Arif builds SEO-friendly websites."
+},
+{
+    "question": "google ranking",
+    "answer": "Arif follows SEO best practices to help websites perform better in search engines."
+},
+{
+    "question": "website speed",
+    "answer": "Arif optimizes websites for fast loading and better performance."
+},
+{
+    "question": "responsive website",
+    "answer": "Every website built by Arif is fully responsive and mobile-friendly."
+},
+{
+    "question": "website security",
+    "answer": "Arif follows modern security practices while developing websites."
+},
+{
+    "question": "favorite movie",
+    "answer": "Arif doesn't have a specific favorite movie."
+},
+{
+    "question": "favorite football player",
+    "answer": "Arif enjoys watching football but doesn't have a specific favorite football player."
+},
+{
+    "question": "favorite football team",
+    "answer": "Arif doesn't have a favorite football club."
+},
+{
+    "question": "favorite app",
+    "answer": "Arif's favorite app is ChatGPT."
+},
+{
+    "question": "favorite website",
+    "answer": "Arif frequently uses GitHub, Google, and ChatGPT."
+},
+{
+    "question": "favorite perfume",
+    "answer": "Arif likes quality perfumes but keeps his favorite brand personal."
+},
+{
+    "question": "favorite shoes",
+    "answer": "Arif likes stylish sneakers."
+},
+{
+    "question": "favorite watch",
+    "answer": "Arif likes modern and elegant watches."
+},
+{
+    "question": "daily routine",
+    "answer": "Arif usually wakes up between 7 and 8 AM, studies, codes for 5 to 6 hours, works on projects, spends time with family, and sleeps around 11 PM."
+},
+{
+    "question": "exercise gym workout",
+    "answer": "Arif believes staying healthy is important, although his main focus is learning and coding."
+},
+{
+    "question": "favorite surah",
+    "answer": "Arif respects and loves the entire Holy Quran equally."
+},
+{
+    "question": "eid ramadan",
+    "answer": "Arif loves Ramadan and enjoys celebrating both Eid-ul-Fitr and Eid-ul-Adha."
+},
+{
+    "question": "tell me a quote motivation",
+    "answer": "\"Success comes to those who never stop learning and never give up.\""
+},
+{
+    "question": "interesting fact",
+    "answer": "Interesting fact: Arif built this AI assistant using HTML, CSS, JavaScript, Node.js, and JSON."
+},
+{
+    "question": "password cnic passport atm bank account salary income property",
+    "answer": "Sorry, this information is private and cannot be shared."
+},
+{
+    "question": "dark mode",
+    "answer": "Dark mode support may be added in future versions of Arif's website."
+},
+{
+    "question": "download cv",
+    "answer": "Arif's CV is available but is shared only when required."
+},
+{
+    "question": "testimonial reviews",
+    "answer": "Client testimonials and completed projects can be found in Arif's portfolio."
+},
+{
+    "question": "certification",
+    "answer": "Arif has educational and technical certificates, including DIT, CIT, Matric, Intermediate, and programming-related achievements."
+},
+
+
+    {
+        "question": "default unknown",
+        "answer": "I'm sorry, I couldn't understand your question. Please try asking differently."
+    }
+
+]

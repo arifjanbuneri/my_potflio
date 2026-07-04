@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Muhammad Arif</title>
+<link rel="stylesheet" href="project.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo-wrap">
+    <span class="logo">MA</span>
+    <span class="logo-text">Muhammad Arif</span>
+  </a>
+
+  <nav> 
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="about.html" data-page="about.html">About</a>
+    <a href="skills.html" data-page="skills.html">Skills</a>
+    <a href="services.html" data-page="services.html">Services</a>
+    <a href="projects.html" data-page="projects.html" class="active">Portfolio</a>
+    <a href="contact.html" data-page="contact.html">Contact</a>
+  </nav>
+
+  <button class="btn" id="aiBtn"><i class="fa-solid fa-robot"></i> AI Assistant</button>
+  
+</header>
+
+<!-- AI Assistant Widget -->
+<div id="aiWidget" class="ai-widget">
+    <div class="ai-head">
+        <span>
+            <i class="fa-solid fa-robot"></i> Arif's Assistant
+        </span>
+        <button id="aiClose" type="button">&times;</button>
+    </div>
+    
+
+    <iframe
+    
+        src="indix.html"
+        id="aiFrame"
+        title="Arif's AI Assistant"
+        style="
+            width:100%;
+            height:420px;
+            border:none;
+            background:#fff;
+            display:block;
+        ">
+    </iframe>
+</div>
+
+<section class="page-banner">
+  <span class="eyebrow">PORTFOLIO</span>
+  <h1>Recent Projects & Developed Systems</h1>
+  <p class="lead">A showcase of production-ready management systems, desktop applications, and customized web solutions.</p>
+  
+  <!-- EXTRA ADDITION: Theme-Matching Interactive Filter -->
+  <div class="filter-container reveal">
+    <button class="filter-btn active" data-filter="all">All Systems</button>
+    <button class="filter-btn" data-filter="desktop">Desktop Apps</button>
+    <button class="filter-btn" data-filter="web">Web Solutions</button>
+    <button class="filter-btn" data-filter="games">Game Dev</button>
+  </div>
+</section>
+
+<!-- MAIN PORTFOLIO GRID -->
+<section class="projects reveal">
+  <div class="project-grid">
+    
+    <div class="project-card reveal" data-category="desktop">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-keyboard"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">Launch Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">Desktop App</span>
+      <h3>2-3 Typing Master Apps</h3>
+      <p>Custom-built desktop typing master applications designed with speed metrics tracking, accuracy percentage counters, and interactive practice lessons.</p>
+      <div class="tech"><span>Python</span><span>C++</span><span>OOP Architecture</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="desktop">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-hotel"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">View Case Study <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">Enterprise</span>
+      <h3>Hotel Management System</h3>
+      <p>A comprehensive system engineered for handling real-time room bookings, dynamic check-in/out workflows, automated billing modules, and staff logs.</p>
+      <div class="tech"><span>C#/.NET</span><span>SQL Database</span><span>Desktop App</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="desktop">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">Launch Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">POS & Retail</span>
+      <h3>Mega Mart Management</h3>
+      <p>Advanced Point of Sale (POS) software built to process fast transactions, manage wholesale inventory, read barcodes, and generate dynamic sales reports.</p>
+      <div class="tech"><span>Java</span><span>MySQL</span><span>Inventory Control</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="desktop">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">Launch Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">EdTech</span>
+      <h3>School Management System</h3>
+      <p>An institutional system managing end-to-end student admission structures, automated student fee ledger entries, report cards, and attendance tracking.</p>
+      <div class="tech"><span>Python</span><span>PyQt/GUI</span><span>Data Engineering</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="web">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-laptop-code"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">View Portfolios <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">Web Design</span>
+      <h3>20+ Creative Portfolios</h3>
+      <p>Successfully designed, coded, and deployed over 20+ responsive portfolio websites globally, featuring SEO optimizations and premium responsive UI layouts.</p>
+      <div class="tech"><span>HTML5</span><span>CSS3</span><span>JavaScript (ES6)</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="games">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-gamepad"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">Play Game <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">Game Dev</span>
+      <h3>17+ Interactive Games</h3>
+      <p>Designed and developed a collection of 17+ engaging games, ranging from classic arcade-style logic games to interactive browser-based mini games with smooth animations.</p>
+      <div class="tech"><span>JavaScript</span><span>Python</span><span>Game Logic</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="desktop">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-chart-line"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">Request Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">B2B Solution</span>
+      <h3>Custom Business Software</h3>
+      <p>Tailor-made workflow automation and accounting platforms built to scale operational capacities and streamline corporate data flows safely.</p>
+      <div class="tech"><span>Software Suite</span><span>CRM Modules</span><span>Architecture</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="web">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-robot"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">View Source <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">AI Integration</span>
+      <h3>AI Assistant Widget</h3>
+      <p>A highly interactive live AI assistant widget embedded directly into custom portfolio systems to address incoming client requests instantaneously.</p>
+      <div class="tech"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+    </div>
+
+    <div class="project-card reveal" data-category="web">
+      <div class="project-thumb custom-p-icon">
+        <i class="fa-solid fa-briefcase"></i>
+        <div class="card-overlay">
+          <a href="#" class="overlay-link">Live Preview <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      <span class="tag">Web</span>
+      <h3>Responsive Business Site</h3>
+      <p>A sleek, premium landing page and full corporate presence website integrated with crisp animation hooks and forms.</p>
+      <div class="tech"><span>HTML</span><span>CSS</span><span>Animations</span></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXTRA ADDITION 1: "Why Work With Me" Value Props Section -->
+<section class="value-props reveal">
+  <span class="eyebrow">OUR STANDARD</span>
+  <h2>Engineered For Excellence</h2>
+  <p class="lead">Every digital architecture is constructed with extreme focus on structural detail and speed performance.</p>
+  
+  <div class="props-grid">
+    <div class="prop-item">
+      <div class="prop-icon"><i class="fa-solid fa-shield-halved"></i></div>
+      <h4>Clean Architecture</h4>
+      <p>Highly sustainable and modern OOP principles ensuring error-free scalable deployments.</p>
+    </div>
+    <div class="prop-item">
+      <div class="prop-icon"><i class="fa-solid fa-bolt"></i></div>
+      <h4>Optimal Performance</h4>
+      <p>Lightweight scripts, optimal database queries, and blazing-fast interaction framework.</p>
+    </div>
+    <div class="prop-item">
+      <div class="prop-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+      <h4>Responsive Precision</h4>
+      <p>Flawless device adaptations across mobile screens, desktop monitors, and web viewports.</p>
+    </div>
+  </div>
+</section>
+
+<!-- EXTRA ADDITION 2: Dynamic Workflow / Production Process Section -->
+<section class="process-section reveal">
+  <span class="eyebrow">THE ROADMAP</span>
+  <h2>My Execution Process</h2>
+  <p class="lead">From initial structure whiteboard ideation to reliable product deployment.</p>
+
+  <div class="process-timeline">
+    <div class="process-step">
+      <span class="step-num">01</span>
+      <h4>Discovery & Tech Stack Selection</h4>
+      <p>Analyzing requirements to hand-pick the perfect frameworks for scalability.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">02</span>
+      <h4>Prototyping & Core Logic</h4>
+      <p>Building foundational OOP models, robust databases, and modular functions.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">03</span>
+      <h4>Polishing UI & Refactoring</h4>
+      <p>Injecting premium CSS layouts, fluid interface tracking, and optimization tags.</p>
+    </div>
+    <div class="process-step">
+      <span class="step-num">04</span>
+      <h4>QA & Deployment</h4>
+      <p>Strict performance evaluations before pushing production builds to global instances.</p>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials reveal">
+  <span class="eyebrow">TESTIMONIALS</span>
+  <h2>What Clients Say</h2>
+  <p class="lead">Trusted for delivering clean, reliable digital solutions.</p>
+
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"Arif delivered an outstanding website that exceeded our expectations. Professional, timely, and skilled."</p>
+      <div class="testi-person"><i class="fa-solid fa-circle-user"></i><div><strong>Ali Raza</strong><span>Founder, StartUp Co</span></div></div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="stars">★★★★★</div>
+      <p>"The AI assistant Arif built for our site improved how visitors interact with us. Highly recommended."</p>
+      <div class="testi-person"><i class="fa-solid fa-circle-user"></i><div><strong>Sana Tariq</strong><span>Director, BrightWorks</span></div></div>
+    </div>
+    <div class="testi-card reveal">
+      <div class="stars">★★★★☆</div>
+      <p>"Great communication and attention to detail throughout the project. Will work together again."</p>
+      <div class="testi-person"><i class="fa-solid fa-circle-user"></i><div><strong>Bilal Ahmed</strong><span>CEO, NextGen</span></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand"><span class="logo">MA</span> Muhammad Arif</div>
+      <p>Building modern digital solutions that help businesses grow and succeed online.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Portfolio</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="services.html">Web Development</a>
+      <a href="services.html">App Development</a>
+      <a href="services.html">UI/UX Design</a>
+      <a href="services.html">AI Assistants</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <p><i class="fa-solid fa-phone"></i> 0331-9998552</p>
+      <p><i class="fa-solid fa-envelope"></i> muhammadarif.connect@gmail.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Pakistan</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">&copy; 2026 Muhammad Arif. All rights reserved.</div>
+</footer>
+
+<button id="topBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<div id="aiWidget" class="ai-widget">
+  <div class="ai-head">
+    <span><i class="fa-solid fa-robot"></i> Arif's Assistant</span>
+    <button id="aiClose">&times;</button>
+  </div>
+  <div class="ai-body" id="aiBody">
+    <div class="ai-msg bot">Hi! I'm Muhammad Arif's assistant. Ask me about his skills, services, projects or how to contact him.</div>
+  </div>
+  <form class="ai-input" id="aiForm">
+    <input type="text" id="aiText" placeholder="Type a message..." autocomplete="off">
+    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+  </form>
+</div>
+
+<button class="ai-fab" id="aiFab"><i class="fa-solid fa-robot"></i></button>
+
+<!-- FILTER COMPONENT LOGIC -->
+<script>
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelector('.filter-btn.active').classList.remove('active');
+    btn.classList.add('active');
+    
+    const category = btn.getAttribute('data-filter');
+    document.querySelectorAll('.project-card').forEach(card => {
+      if (category === 'all' || card.getAttribute('data-category') === category) {
+        card.style.display = 'flex';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+</script>
+<script src="script.js"></script>
+</body>
+</html>

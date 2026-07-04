@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills | Muhammad Arif</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo-wrap">
+    <span class="logo">MA</span>
+    <span class="logo-text">Muhammad Arif</span>
+  </a>
+
+  <nav>
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="about.html" data-page="about.html">About</a>
+    <a href="skills.html" data-page="skills.html">Skills</a>
+    <a href="services.html" data-page="services.html">Services</a>
+    <a href="projects.html" data-page="projects.html">Portfolio</a>
+    <a href="contact.html" data-page="contact.html">Contact</a>
+  </nav>
+
+  <button class="btn" id="aiBtn"><i class="fa-solid fa-robot"></i> AI Assistant</button>
+</header>
+
+<section class="page-banner">
+  <span class="eyebrow">WHAT I KNOW</span>
+  <h1>Skills & Tools</h1>
+  <p class="lead">Languages, frameworks and abilities I use to deliver finished projects.</p>
+</section>
+
+<section class="skills-section reveal">
+  <div class="skill-bars">
+    <div class="skill-bar reveal">
+      <div class="skill-bar-head"><span>HTML / CSS</span><span>95%</span></div>
+      <div class="track"><div class="fill" style="width:95%"></div></div>
+    </div>
+    <div class="skill-bar reveal">
+      <div class="skill-bar-head"><span>JavaScript</span><span>88%</span></div>
+      <div class="track"><div class="fill" style="width:88%"></div></div>
+    </div>
+    <div class="skill-bar reveal">
+      <div class="skill-bar-head"><span>Python</span><span>85%</span></div>
+      <div class="track"><div class="fill" style="width:85%"></div></div>
+    </div>
+    <div class="skill-bar reveal">
+      <div class="skill-bar-head"><span>C++ / DSA / OOP</span><span>80%</span></div>
+      <div class="track"><div class="fill" style="width:80%"></div></div>
+    </div>
+    <div class="skill-bar reveal">
+      <div class="skill-bar-head"><span>Web & App Development</span><span>90%</span></div>
+      <div class="track"><div class="fill" style="width:90%"></div></div>
+    </div>
+    <div class="skill-bar reveal">
+      <div class="skill-bar-head"><span>UI/UX & Professional Design</span><span>87%</span></div>
+      <div class="track"><div class="fill" style="width:87%"></div></div>
+    </div>
+    <div class="skill-bar reveal">
+      <div class="skill-bar-head"><span>Data Entry</span><span>92%</span></div>
+      <div class="track"><div class="fill" style="width:92%"></div></div>
+    </div>
+  </div>
+
+  <div class="skills" style="margin-top:50px;justify-content:center;">
+    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span>
+    <span>C++</span><span>DSA</span><span>OOP</span><span>UI/UX</span><span>AI Assistants</span>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand"><span class="logo">MA</span> Muhammad Arif</div>
+      <p>Building modern digital solutions that help businesses grow and succeed online.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Portfolio</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="services.html">Web Development</a>
+      <a href="services.html">App Development</a>
+      <a href="services.html">UI/UX Design</a>
+      <a href="services.html">AI Assistants</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <p><i class="fa-solid fa-phone"></i> 0331-9998552</p>
+      <p><i class="fa-solid fa-envelope"></i> muhammadarif.connect@gmail.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Pakistan</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">&copy; 2026 Muhammad Arif. All rights reserved.</div>
+</footer>
+
+<button id="topBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<div id="aiWidget" class="ai-widget">
+  <div class="ai-head">
+    <span><i class="fa-solid fa-robot"></i> Arif's Assistant</span>
+    <button id="aiClose">&times;</button>
+  </div>
+  <div class="ai-body" id="aiBody">
+    <div class="ai-msg bot">Hi! I'm Muhammad Arif's assistant. Ask me about his skills, services, projects or how to contact him.</div>
+  </div>
+  <form class="ai-input" id="aiForm">
+    <input type="text" id="aiText" placeholder="Type a message..." autocomplete="off">
+    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+  </form>
+</div>
+
+<button class="ai-fab" id="aiFab"><i class="fa-solid fa-robot"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>

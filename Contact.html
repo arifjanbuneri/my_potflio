@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Muhammad Arif</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- Header Section -->
+<header>
+  <a href="index.html" class="logo-wrap">
+    <span class="logo">MA</span>
+    <span class="logo-text">Muhammad Arif</span>
+  </a>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="projects.html">Portfolio</a>
+    <a href="contact.html" data-page="contact.html">Contact</a>
+  </nav>
+
+  <button class="btn" id="aiBtn">AI Assistant</button>
+</header>
+
+
+
+<!-- Page Banner Section -->
+<section class="page-banner">
+  <h1>Let's Work Together</h1>
+  <p class="lead">Have a project in mind? I'd love to hear from you. Reach out and let's create something amazing.</p>
+</section>
+
+<!-- 4-Column Contact Cards Grid -->
+<section class="contact-grid-section">
+  <div class="contact-cards-container">
+    
+    <!-- Phone Card -->
+    <div class="contact-card">
+      <div class="card-icon-wrap"><i class="fa-solid fa-phone"></i></div>
+      <h3>Phone</h3>
+      <p>0331-9998552</p>
+      <a href="tel:03319998552" class="card-link">Call Now</a>
+    </div>
+
+    <!-- Email Card -->
+    <div class="contact-card">
+      <div class="card-icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+      <h3>Email</h3>
+      <p>muhammadarif.connect@gmail.com</p>
+      <a href="mailto:muhammadarif.connect@gmail.com" class="card-link">Send Email</a>
+    </div>
+
+    <!-- WhatsApp Card -->
+    <div class="contact-card">
+      <div class="card-icon-wrap"><i class="fa-brands fa-whatsapp"></i></div>
+      <h3>WhatsApp</h3>
+      <p>0331-9998552</p>
+      <a href="https://wa.me/923319998552" target="_blank" class="card-link">Chat on WhatsApp</a>
+    </div>
+
+    <!-- Location Card -->
+    <div class="contact-card">
+      <div class="card-icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
+      <h3>Location</h3>
+      <p>Pakistan</p>
+      <span class="card-status">Available Worldwide</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- Split Contact Form & Map Section (Strictly Based on Screenshot 2026-07-04 022023_3.jpg) -->
+<section class="contact-form-section">
+  <div class="form-map-wrap">
+    
+    <!-- Left Side: Form Container -->
+    <div class="form-container">
+      <span class="form-sub">SEND A MESSAGE</span>
+      <h2>Get In Touch</h2>
+      <p class="form-desc">Fill out the form below and I'll get back to you as soon as possible.</p>
+      
+      <form id="contactForm">
+        <div class="form-row">
+          <div class="input-group">
+            <label>Your Name *</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" placeholder="John Doe" required>
+            </div>
+          </div>
+          <div class="input-group">
+            <label>Email Address *</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" placeholder="john@example.com" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="input-group">
+            <label>Phone Number</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-phone"></i>
+              <input type="tel" placeholder="+92 300 0000000">
+            </div>
+          </div>
+          <div class="input-group">
+            <label>Subject *</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-tag"></i>
+              <select required>
+                <option value="" disabled selected>Select a subject</option>
+                <option value="web">Web Development</option>
+                <option value="software">Software Creation</option>
+                <option value="uiux">UI/UX Design</option>
+                <option value="other">Other Inquiry</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label>Your Message *</label>
+          <div class="input-wrapper textarea-wrapper">
+            <i class="fa-solid fa-comment"></i>
+            <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+        </div>
+
+        <div class="privacy-check">
+          <input type="checkbox" id="privacy" required>
+          <label for="privacy">I agree to the privacy policy and processing of my personal data.</label>
+        </div>
+
+        <button type="submit" class="submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+
+    <!-- Right Side: Map & Hours Container -->
+    <div class="map-hours-container">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13208.675038144078!2d72.0231!3d34.2096!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dc238515555555%3A0x5555555555555555!2sPakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      
+      <div class="hours-card">
+        <h3><i class="fa-solid fa-clock"></i> Working Hours</h3>
+        <div class="hours-row"><span>Monday — Friday</span> <span>9:00 AM — 6:00 PM</span></div>
+        <div class="hours-row"><span>Saturday</span> <span>10:00 AM — 4:00 PM</span></div>
+        <div class="hours-row"><span>Sunday</span> <span class="closed">Closed</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Follow Me Section -->
+<section class="follow-section">
+  <span class="connect-tag">CONNECT</span>
+  <h2>Follow Me</h2>
+  <p class="follow-lead">Stay updated with my latest projects and insights.</p>
+  
+  <div class="social-cards-grid">
+    <a href="#" class="social-card"><i class="fa-brands fa-github"></i><span>GitHub</span></a>
+    <a href="#" class="social-card"><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn</span></a>
+    <a href="#" class="social-card"><i class="fa-brands fa-facebook-f"></i><span>Facebook</span></a>
+    <a href="#" class="social-card"><i class="fa-brands fa-instagram"></i><span>Instagram</span></a>
+    <a href="https://wa.me/923319998552" target="_blank" class="social-card"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+  </div>
+</section>
+
+<!-- AI CTA Section -->
+<!-- AI Call to Action Section with Button -->
+<section class="ai-cta-banner">
+  <h2>Prefer to Chat with AI?</h2>
+  <p>My AI Assistant is available 24/7 to answer questions, provide pricing, and detail my services instantly.</p>
+  <button class="ai-banner-btn" id="aiBannerBtn">
+    <i class="fa-solid fa-robot"></i>
+    <a href="indix.html"> Talk to AI Assistant</a>
+  </button>
+</section>
+
+<!-- Footer Section -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand"><span class="logo">MA</span> Muhammad Arif</div>
+      <p>Building modern digital experiences that help businesses grow and succeed in the online world.</p>
+      <div class="footer-socials">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Portfolio</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#">Web Development</a>
+      <a href="#">E-Commerce</a>
+      <a href="#">UI/UX Design</a>
+      <a href="#">SEO Optimization</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contact Info</h4>
+      <p><i class="fa-solid fa-phone"></i> +92 331 9998552</p>
+      <p><i class="fa-solid fa-envelope"></i> muhammadarif.connect@gmail.com</p>
+      <p><i class="fa-solid fa-location-dot"></i> Pakistan</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>&copy; 2026 Muhammad Arif. All Rights Reserved.</span>
+    <span class="admin-link"><i class="fa-solid fa-lock"></i> Admin</span>
+  </div>
+</footer>
+
+<!-- Floating Utility Controls -->
+<button id="topBtn"><i class="fa-solid fa-arrow-up"></i></button>
+<button class="ai-fab" id="aiFab"><i class="fa-solid fa-robot"></i></button>
+
+</body>
+</html>
